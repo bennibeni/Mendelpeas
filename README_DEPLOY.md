@@ -9,7 +9,7 @@ Prerequisito: devi prima creare il repository vuoto "Mendelpeas" su <https://git
 create a new repository on the command line
 git init
 git add README.md
-git commit -m "first commit"
+git add .; git commit -m "first commit"
 git branch -M main
 git remote add origin <https://github.com/bennibeni/Mendelpeas.git>
 git push -u origin main
@@ -21,7 +21,7 @@ git push origin main
 
 Per fare il deploy su Vercel:
 
-Vai su vercel.com e accedi con il tuo account GitHub.
+Vai su vercel.com (<https://vercel.com/torredihanois-projects>) e accedi con il tuo account GitHub.
 Clicca Add New → Project.
 Seleziona il repository bennibeni/Mendelpeas dalla lista (autorizza Vercel se richiesto).
 Vercel rileverà automaticamente che è un progetto Next.js — le impostazioni di build di default vanno bene:
@@ -32,6 +32,12 @@ Output Directory: (lascia default)
 Clicca Deploy.
 
 Dopo qualche minuto avrai un URL live tipo [Mendelpeas-xxxx.vercel.app](https://Mendelpeas-plum.vercel.app/). Ogni push su main su GitHub aggiornerà automaticamente il deploy.
+
+<https://vercel.com/torredihanois-projects/mendelpeas>
+Runtime Settings
+Disable Vercel Authentication
+Anyone will be able to view your deployments without being a member of your team.
+To confirm, type “disable vercel authentication”
 
 ## ===================================================================================
 
