@@ -418,4 +418,26 @@ export const styles = {
     fontSize: "15px",
     fontStyle: "italic",
   },
+
+  projectsFooter: {
+    boxSizing: "border-box",
+    width: "min(680px, 100%)",
+    margin: "18px auto 0",
+    padding: "14px 18px",
+    border: "1px solid #b9cee8",
+    borderRadius: "8px",
+    background: "var(--accent-soft)",
+
+    "& a": {
+      color: "var(--accent)",
+      fontSize: "0.9rem",
+      fontWeight: 700,
+      textDecoration: "none",
+    },
+
+    "& a:hover, & a:focus-visible": {
+      color: "var(--ink)",
+      textDecoration: "underline",
+    },
+  },
 };

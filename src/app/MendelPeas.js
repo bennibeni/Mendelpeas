@@ -2,16 +2,16 @@
 
 import Image from "next/image";
 import { useMemo, useState } from "react";
+import { calcolaStatistiche, generaFiglio } from "./genetics";
 import { styles } from "./styles";
-import { generaFiglio, calcolaStatistiche } from "./genetics";
 
-import StatisticheCumulative from "./StatisticheCumulative";
-import StoricoIndividui from "./StoricoIndividui";
-import PunnettSquare from "./PunnettSquare";
 import DominanzaExamples from "./DominanzaExamples";
+import GameteSvg from "./GameteSvg";
 import GenotypeTheoryTable from "./GenotypeTheoryTable";
 import PeaPhenotypeSvg from "./PeaPhenotypeSvg";
-import GameteSvg from "./GameteSvg";
+import PunnettSquare from "./PunnettSquare";
+import StatisticheCumulative from "./StatisticheCumulative";
+import StoricoIndividui from "./StoricoIndividui";
 
 function interpretaDominanza(
   coppia,
@@ -240,6 +240,10 @@ export default function MendelPeas() {
       <StatisticheCumulative statistiche={statistiche} totale={figli.length} />
 
       <StoricoIndividui figli={figli} />
+
+      <footer className="projects-footer">
+        <a href="https://links-page-bennibeni.vercel.app/">← All projects</a>
+      </footer>
     </main>
   );
 }
